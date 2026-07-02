@@ -19,7 +19,8 @@ ENV/
 embeddings_cache.npy
 candidate_ids_cache.npy
 
-# ── OS noise ──────────────────────────────────────────────────────────────
+# ── One-time setup scripts ─────────────────────────────────────────────────
+git_init.bat
 .DS_Store
 Thumbs.db
 desktop.ini
